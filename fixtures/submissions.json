@@ -1,0 +1,24 @@
+[
+  {
+    "submission": "notice-72",
+    "sender": "staff@school.test",
+    "recipients": [
+      "class-a@campus.test",
+      "class-b@campus.test",
+      "retired@campus.test",
+      "visits@ward.test"
+    ],
+    "ttl": 300,
+    "payload": "lesson-pack-1.eml"
+  },
+  {
+    "submission": "notice-73",
+    "sender": "staff@school.test",
+    "recipients": [
+      "class-a@campus.test",
+      "clinical@ward.test"
+    ],
+    "ttl": 120,
+    "payload": "lesson-pack-2.eml"
+  }
+]

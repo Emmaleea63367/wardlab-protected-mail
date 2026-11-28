@@ -1,0 +1,11 @@
+{
+  "domains": {
+    "campus.test": {"id": "c7", "mx": [[10, "mx-a.campus.test"], [20, "mx-b.campus.test"]], "policy": {"hosts": ["*.campus.test"], "max_age": 60}},
+    "ward.test": {"id": "w2", "mx": [[10, "mx.ward.test"]], "policy": {"hosts": ["mx.ward.test"], "max_age": 90}}
+  },
+  "mx": {
+    "mx-a.campus.test": {"temporary": ["class-b@campus.test"], "permanent": ["retired@campus.test"], "data": "accept_then_close", "reveal": false},
+    "mx-b.campus.test": {"temporary": [], "permanent": [], "data": "accept", "reveal": true},
+    "mx.ward.test": {"temporary": [], "permanent": [], "data": "accept", "reveal": true}
+  }
+}

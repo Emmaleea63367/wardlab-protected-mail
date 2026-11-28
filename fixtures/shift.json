@@ -1,0 +1,9 @@
+{
+  "spool_bytes": 52428800,
+  "eligible_workers": 3,
+  "connect_timeout_seconds": 3,
+  "known_domains": [
+    "campus.test",
+    "ward.test"
+  ]
+}
